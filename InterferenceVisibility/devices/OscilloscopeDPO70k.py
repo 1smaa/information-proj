@@ -313,8 +313,7 @@ class Oscilloscope():
 if __name__ == '__main__':
     import matplotlib.pyplot as plt
 
-    #osc = Oscilloscope(usb_address='TCPIP::192.168.50.205::INSTR', active_channels=[1,2], connect_at_start=True, memory=int(1e6))
-    osc = Oscilloscope(usb_address='TCPIP::192.168.50.205::INSTR', active_channels=[1,2], connect_at_start=True, memory=int(1e6))
+    osc = Oscilloscope(usb_address='', active_channels=[1,2], connect_at_start=True, memory=int(1e6))
     v_scale = 12e-3
     osc.modify_vertical_scale([(1,v_scale),(2,v_scale)])
 
